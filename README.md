@@ -1,4 +1,10 @@
-### Installation
+# dotfiles
 
-Execute the post installation steps for NvChad: https://nvchad.com/docs/quickstart/install
+Managed with [chezmoi](https://www.chezmoi.io/).
 
+## Setup
+
+```sh
+brew install chezmoi
+chezmoi init --apply git@github.com:luca-heitmann/dotfiles.git
+```
